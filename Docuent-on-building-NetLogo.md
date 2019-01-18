@@ -59,7 +59,7 @@ Now you can use `sbt` to build NetLogo.
 
 To test the build, you can run `./sbt netlogo/run` to start the GUI. 
 
-Open `Mathematica-Link/build.sbt`, you will see:
+Open `NetLogo/Mathematica-Link/build.sbt`, you will see:
 
 ```text
 libraryDependencies +=
@@ -74,6 +74,15 @@ Finally, build the NetLogo release:
 ```text
 ./sbt dist/buildNetLogo
 ./sbt "dist/packageLinuxAggregate 1.8-universal"
+```
+
+## Run NetLogo
+
+The build can be found in `NetLogo/dist/target/linux-aggregate-universal/NetLogo 6.0.4`. However, for some reasons, native binaries in my build including `NetLogo/dist/target/linux-aggregate-universal/NetLogo 6.0.4/NetLogo` doesn't work. To use NetLogo, I have to do:
+
+```text
+cd "NetLogo/dist/target/linux-aggregate-universal/NetLogo 6.0.4/app"
+java -jar netlogo-6.0.4.jar
 ```
 
 
