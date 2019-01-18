@@ -18,7 +18,7 @@ Javapackager is provided in the openjfx package, but you need to tell `update-al
 sudo update-alternatives --install /usr/bin/javapackager javapackager /usr/lib/jvm/java-8-openjdk-amd64/bin/javapackager 1
 ```
 
-Wkhtmltopdf is needed to create pdf documentations of NetLogo. Ubuntu repository contain a wkhtmltopdf package, but it is not the required QT patched version.  You need to do the following to install the wkhtmltopdf patched QT:
+Wkhtmltopdf is needed to create pdf documentations of NetLogo. Default Ubuntu repository contains a wkhtmltopdf package, but it is not the required QT patched version.  You need to do the following to install the wkhtmltopdf patched QT:
 
 ```text
 cd ~/Downloads
