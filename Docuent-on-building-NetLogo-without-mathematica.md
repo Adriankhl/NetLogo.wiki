@@ -1,4 +1,4 @@
-Since there are too much information in the main wiki page, I would like to document here my personal experience on building, using, and developing NetLogo based on a stable version.
+Since there are too much information in the main wiki page, and the Mathematica plugin project is not well maintained. I would like to document here my personal experience on building, using, and developing NetLogo based on a stable version, without mathematica.
 
 ## Some background
 OS: Linux Mint 19.1 64bit, (basically same as Ubuntu)
