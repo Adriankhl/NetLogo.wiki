@@ -9,7 +9,7 @@ Target: NetLogo 6.0.4
 Install the dependencies:
 
 ```text
-sudo apt install git curl pandoc nodejs openjdk-8 openjfx wget
+sudo apt install git curl pandoc nodejs openjdk-8* openjfx wget
 ```
 
 Javapackager is provided in the openjfx package, but you need to tell `update-alternatives` where is the binary.
