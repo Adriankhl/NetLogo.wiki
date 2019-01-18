@@ -52,6 +52,8 @@ Now you can use `sbt` to build NetLogo.
 ./sbt all
 ```
 
+To test the build, you can run `./sbt netlogo/run` to start the GUI. 
+
 
 
 
