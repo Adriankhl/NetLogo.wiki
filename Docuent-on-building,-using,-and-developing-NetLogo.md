@@ -28,6 +28,20 @@ sudo dpkg -i wkhtmltox_0.12.5-1.bionic_amd64.deb
 sudo apt --fix-broken install
 ```
 
+Besides, you need to install Mathematica in order to build the NetLogo-Mathematica plugin.
+
+## Cloning the repository
+
+Do the following to download all the files:
+
+```text
+cd  ~/git
+git clone https://github.com/NetLogo/NetLogo.git
+cd NetLogo
+git checkout 6.0.4
+git checkout -b working
+git submodule update --init
+```
 
 
 
