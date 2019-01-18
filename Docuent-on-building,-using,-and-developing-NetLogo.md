@@ -1,16 +1,32 @@
 Since there are too much information in the main wiki page, I would like to document my personal experience on building, using, and developing NetLogo based on a stable version.
 
-## My OS
-Linux Mint 19.1
+## Some background
+OS: Linux Mint 19.1 64bit, (basically same as Ubuntu)
+Target: NetLogo 6.0.4
 
 ## Start preparing the environment
 
 Install the dependencies:
+
 ```text
-sudo apt install git curl pandoc nodejs openjdk-8 openjfx
+sudo apt install git curl pandoc nodejs openjdk-8 openjfx wget
 ```
 
+Javapackager is provided in the openjfx package, but you need to tell `update-alternatives` where is the binary.
+
+```text
 sudo update-alternatives --install /usr/bin/javapackager javapackager /usr/lib/jvm/java-8-openjdk-amd64/bin/javapackager 1
+```
+
+Wkhtmltopdf is needed to create pdf documentations of NetLogo. Ubuntu repository contain a wkhtmltopdf package, but it is not the required QT patched version.  You need to do the following to install the wkhtmltopdf patched QT:
+
+```text
+cd ~/Downloads
+sudo apt install libfontenc1 xfonts-75dpi xfonts-base xfonts-encodings xfonts-utils openssl build-essential libssl-dev libxrender-dev git-core libx11-dev libxext-dev libfontconfig1-dev libfreetype6-dev fontconfig
+wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox_0.12.5-1.bionic_amd64.deb
+sudo dpkg -i wkhtmltox_0.12.5-1.bionic_amd64.deb
+sudo apt --fix-broken install
+```
 
 
 
