@@ -1,9 +1,11 @@
-Since there are too much information in the main wiki page, and the Mathematica plugin project is not well maintained. I would like to document here my personal experience on building, using, and developing NetLogo based on a stable version.
+Since there are too much information in the main wiki page. I would like to document here my personal experience on building, using, and developing NetLogo based on a stable version.
 
 ## Some background
 OS: Linux Mint 19.1 64bit, (basically same as Ubuntu)
 
-Target: NetLogo 6.0.4
+Mathematica: 11.0.1
+
+Target: Build NetLogo 6.0.4
 
 ## Start preparing the environment
 
@@ -12,6 +14,9 @@ Install the dependencies:
 ```text
 sudo apt install git curl pandoc nodejs openjdk-8* openjfx wget
 ```
+
+Run `sudo update-alternatives --config java` and choose the appropiate openjdk-8.
+
 
 Javapackager is provided in the openjfx package, but you need to tell `update-alternatives` where is the binary.
 
@@ -53,6 +58,27 @@ Now you can use `sbt` to build NetLogo.
 ```
 
 To test the build, you can run `./sbt netlogo/run` to start the GUI. 
+
+Open `Mathematica-Link/build.sbt`, you will see:
+
+```text
+libraryDependencies +=
+  "com.wolfram.jlink" % "JLink" % "10.3.0" from
+"file:///Applications/Mathematica.app/Contents/SystemFiles/Links/JLink/JLink.jar"
+```
+
+You need to modify `/Applications/Mathematica.app/Contents/SystemFiles/Links/JLink/JLink.jar` to the path of `JLink.jar` of your Mathematica. Also modify "10.3.0" to your Mathematica version.
+
+Finally, build the NetLogo release:
+
+```text
+./sbt dist/buildNetLogo
+./sbt "dist/packageLinuxAggregate 1.8-universal"
+```
+
+
+
+
 
 
 
