@@ -44,6 +44,13 @@ git checkout -b working
 git submodule update --init
 ```
 
+## Building NetLogo
+
+Now you can use `sbt` to build NetLogo.
+
+```text
+./sbt all
+```
 
 
 
