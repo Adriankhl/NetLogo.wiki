@@ -2,6 +2,7 @@ Since there are too much information in the main wiki page, I would like to docu
 
 ## Some background
 OS: Linux Mint 19.1 64bit, (basically same as Ubuntu)
+
 Target: NetLogo 6.0.4
 
 ## Start preparing the environment
