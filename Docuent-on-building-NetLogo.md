@@ -101,7 +101,7 @@ java -Xmx1024m -XX:+UseParallelGC -Dfile.encoding=UTF-8 -cp "$CLASSPATH" org.nlo
 
 Then you can run NetLogo GUI by `sh NetLogo.sh` to start using the GUI.
 
-Similarly, you can run NetLogo3D by:
+Similarly, you can run NetLogo3D GUI by:
 
 ```text
 cd "NetLogo/dist/target/linux-aggregate-universal/NetLogo 6.0.4/app"
