@@ -48,8 +48,8 @@ Do the following to download all the files:
 cd  ~/git
 git clone https://github.com/NetLogo/NetLogo.git
 cd NetLogo
-git checkout 6.0.4
-git checkout -b working
+git checkout 6.1.0
+git checkout -b working-6.1.0
 git submodule update --init
 ```
 
