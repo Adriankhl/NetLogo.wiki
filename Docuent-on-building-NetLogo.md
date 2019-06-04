@@ -5,7 +5,7 @@ OS: Linux Mint 19.1 64bit, (basically same as Ubuntu)
 
 Mathematica: 11.0.1
 
-Target: Build NetLogo 6.0.4
+Target: Build NetLogo 6.1.0
 
 ## Start preparing the environment
 
@@ -20,9 +20,13 @@ Run `sudo update-alternatives --config java` and choose the appropiate openjdk-8
 
 Javapackager is provided in the openjfx package, but you need to tell `update-alternatives` where is the binary.
 
+
+
 ```text
 sudo update-alternatives --install /usr/bin/javapackager javapackager /usr/lib/jvm/java-8-openjdk-amd64/bin/javapackager 1
 ```
+
+Currently (2019-6-4), there is a bug in the openjfx of Ubuntu (https://bugs.launchpad.net/ubuntu/+source/openjfx/+bug/1799946), so you have to downgrade the package by `sudo apt install openjfx=8u161-b12-1ubuntu2 libopenjfx-java=8u161-b12-1ubuntu2 libopenjfx-jni=8u161-b12-1ubuntu2`.
 
 Wkhtmltopdf is needed to create pdf documentations of NetLogo. Default Ubuntu repository contains a wkhtmltopdf package, but it is not the required QT patched version.  You need to do the following to install the wkhtmltopdf patched QT:
 
