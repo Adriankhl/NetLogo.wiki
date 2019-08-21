@@ -14,6 +14,6 @@ Since I don't have mathematica on Windows do `rm -rf Mathematica-Link`
 For sbt 1.2.8
 
 ```
-sbt -J-Xmx2048M all
+sbt -mem 2048 all
 sbt netlogo/run
 ```
