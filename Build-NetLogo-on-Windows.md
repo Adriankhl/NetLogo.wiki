@@ -1,4 +1,4 @@
-Download Git Bash
+Download Git Bash, sbt, zulu openjdk (https://www.azul.com/downloads/zulu-community/?&version=java-8-lts&os=windows&architecture=x86-64-bit&package=jdk-fx)
 ```text
 cd  ~/git
 git clone https://github.com/NetLogo/NetLogo.git
