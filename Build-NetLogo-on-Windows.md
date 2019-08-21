@@ -9,3 +9,9 @@ git submodule update --init
 ```
 
 Since I don't have mathematica on Windows do `rm -rf Mathematica-Link`
+
+For sbt 1.2.8
+
+```
+sbt -J-Xmx2048M all
+```
