@@ -17,9 +17,3 @@ For sbt 1.2.8
 sbt -J-Xmx2048M all
 sbt netlogo/run
 ```
-
-Bundle NetLogo
-
-```
-sbt dist/buildNetLogo
-```
