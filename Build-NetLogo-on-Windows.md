@@ -4,8 +4,8 @@ Download Git Bash, sbt, corretto openjdk 8 (https://github.com/corretto/corretto
 cd  ~/git
 git clone https://github.com/NetLogo/NetLogo.git
 cd NetLogo
-git checkout 6.1.0
-git checkout -b working-6.1.0
+git checkout 6.1.1
+git checkout -b working-6.1.1
 git submodule update --init
 ```
 
