@@ -1,4 +1,4 @@
-Download Git Bash, sbt, zulu openjdk (https://www.azul.com/downloads/zulu-community/?&version=java-8-lts&os=windows&architecture=x86-64-bit&package=jdk-fx)
+Download Git Bash, sbt, corretto openjdk 8 (https://github.com/corretto/corretto-8/releases)
 
 ```text
 cd  ~/git
